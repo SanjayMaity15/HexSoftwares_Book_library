@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Book Library</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📚 My Book Library</h1>
+    </header>
+
+    <div class="container">
+        <!-- Search Bar -->
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search books...">
+            <button onclick="searchBooks()">Search</button>
+        </div>
+
+        <!-- Categories -->
+        <div class="categories">
+            <button class="active" onclick="filterCategory('all', event)">All</button>
+            <button onclick="filterCategory('Fiction', event)">Fiction</button>
+            <button onclick="filterCategory('Non-Fiction', event)">Non-Fiction</button>
+            <button onclick="filterCategory('Science', event)">Science</button>
+        </div>
+
+        <!-- Books Grid -->
+        <div class="books-grid" id="booksGrid">
+            <!-- Book cards will be injected here -->
+        </div>
+
+        <!-- Borrowing History -->
+        <div class="history">
+            <h2>Borrowing History</h2>
+            <ul id="historyList">
+                <!-- Borrowed books list -->
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 My Book Library. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
